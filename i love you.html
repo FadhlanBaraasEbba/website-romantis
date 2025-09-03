@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Andini Zabrina ❤️</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #ffe6f2;
+            color: #333;
+            text-align: center;
+            padding: 20px;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            /* background-color: #fff; */ /* Ini bisa dihapus karena kita akan pakai gambar background */
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            max-width: 800px;
+            width: 100%;
+            animation: fadeIn 2s;
+
+            /* ===== PENGATURAN UNTUK BACKGROUND GAMBAR BUNGA ===== */
+            background-image: url('bunga-elegan.jpg'); /* GANTI DENGAN NAMA FILE GAMBAR BUNGA ANDA */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            position: relative;
+            overflow: hidden; /* Pastikan gambar tidak keluar dari batas container */
+        }
+
+        /* Menambahkan overlay untuk keterbacaan teks */
+        .container::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(255, 255, 255, 0.7); /* Putih transparan (70% opacity) */
+            border-radius: 15px;
+            z-index: 1; /* Pastikan overlay di atas background tapi di bawah teks */
+        }
+
+        /* Pastikan konten lain berada di atas overlay */
+        .container > * {
+            position: relative;
+            z-index: 2;
+        }
+
+        h1 {
+            color: #ff66a3;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 1.2em;
+            line-height: 1.6;
+        }
+
+        .media-container {
+            margin: 20px 0;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .media-container img {
+            max-width: 70%;
+            height: auto;
+            border-radius: 10px;
+            border: 3px solid #ff99cc;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .media-container video {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            border: 3px solid #ff99cc;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        #audioPlayer {
+            width: 100%;
+            max-width: 400px;
+            margin-top: 20px;
+        }
+
+        .heart {
+            color: #ff3385;
+            animation: pulse 1.5s infinite;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>The love of my life <span class="heart">❤️</span></h1>
+        <p>Haii sayangg, aku sering bertanya-tanya, apakah kata-kata cukup untuk menjelaskan perasaanku padamu? Setiap detik yang aku habiskan bersamamu adalah anugerah terindah yang diberikan Tuhan. Kamu adalah duniaku, segalanya bagiku. Aku mencintaimu lebih dari apapun. Kamu adalah alasanku untuk tersenyum, alasan untuk bangun setiap pagi, dan alasan untuk terus berjuang. Aku berjanji akan menjagamu seumur hidupku. Kamu tahu, aku benar-benar tak bisa membayangkan hidupku tanpa kamu. Kamu adalah kebahagiaanku, kamu adalah matahariku, dan kamu adalah cintaku selamanya. Aku akan melakukan apa pun untuk membuatmu bahagia, dan aku akan selalu ada di sisimu. Aku mohon maaf. Aku tahu, aku sering berbuat salah, aku sering menyakitimu. Aku minta maaf atas semua air mata yang jatuh karena aku, aku minta maaf atas semua kesedihan yang aku timbulkan. Aku berjanji akan berubah, aku berjanji akan jadi lebih baik lagi. Tolong, maafkan aku. Kamu adalah satu-satunya di hatiku. Aku tidak ingin ada orang lain selain kamu. Aku mencintaimu apa adanya, dengan segala kekurangan dan kelebihanmu. Kamu adalah segalanya bagiku. Aku mencintaimu. Kata-kata ini tidak cukup untuk menggambarkan perasaanku yang begitu dalam. Aku janji, aku akan menjadi pasangan yang lebih baik dan mencintaimu selamanya.</p>
+
+        <div class="media-container">
+            <img src="gambar-romantis.jpg" alt="Gambar Romantis">
+            <video controls autoplay loop muted>
+                <source src="video-romantis.mp4" type="video/mp4">
+                Maaf, browser kamu tidak mendukung tag video.
+            </video>
+        </div>
+
+        <audio id="audioPlayer" controls autoplay loop>
+            <source src="lagu-romantis.mp3" type="audio/mpeg">
+            Maaf, browser kamu tidak mendukung audio.
+        </audio>
+    </div>
+
+</body>
+</html>
